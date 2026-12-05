@@ -62,15 +62,6 @@ export const projects = [
     visibility: "Public"
   },
   {
-    name: "Baby",
-    category: "Backend",
-    description: "Private JavaScript repository. Implementation details are not publicly available.",
-    features: ["Private repository"],
-    stack: ["JavaScript"],
-    github: "",
-    visibility: "Private"
-  },
-  {
     name: "Local Enterprise AI Assistant",
     category: "RAG",
     description: "Enterprise-grade private AI assistant with RAG, vector search, document intelligence and secure knowledge retrieval using Ollama.",
@@ -97,15 +88,7 @@ export const projects = [
     github: "https://github.com/jayabackenddev/Automated-Quotation-Platform",
     visibility: "Public"
   },
-  {
-    name: "Tendryxa AI",
-    category: "AI",
-    description: "Private Python-based AI project. Implementation details are not publicly available.",
-    features: ["Private repository"],
-    stack: ["Python"],
-    github: "",
-    visibility: "Private"
-  },
+
   {
     name: "AI Procurement Platform",
     category: "AI",
@@ -161,12 +144,12 @@ export const projects = [
     visibility: "Public"
   },
   {
-    name: "Fluid AI Assessment",
+    name: "Notes API with FastAPI",
     category: "Backend",
     description: "FastAPI Notes API built as part of a coding assessment, with note management, validation, storage and automated tests.",
     features: ["Notes management", "Input validation", "API development", "Automated testing"],
     stack: ["Python", "FastAPI", "REST API", "Pytest"],
-    github: "https://github.com/jayabackenddev/Fuild-AI-Assessment",
+    github: "https://github.com/jayabackenddev/Notes-API-with-FastAPI",
     visibility: "Public"
   },
   {
