@@ -53,15 +53,6 @@ export const experiences = [
   
 export const projects = [
   {
-    name: "Jaya AI Portfolio",
-    category: "Frontend",
-    description: "Personal AI Software Engineer portfolio showcasing professional experience, technical skills and software projects.",
-    features: ["Professional portfolio", "Project showcase", "Responsive interface"],
-    stack: ["React", "TypeScript", "JavaScript"],
-    github: "https://github.com/jayabackenddev/jaya-ai-portfolio",
-    visibility: "Public"
-  },
-  {
     name: "Local Enterprise AI Assistant",
     category: "RAG",
     description: "Enterprise-grade private AI assistant with RAG, vector search, document intelligence and secure knowledge retrieval using Ollama.",
@@ -149,7 +140,7 @@ export const projects = [
     description: "FastAPI Notes API built as part of a coding assessment, with note management, validation, storage and automated tests.",
     features: ["Notes management", "Input validation", "API development", "Automated testing"],
     stack: ["Python", "FastAPI", "REST API", "Pytest"],
-    github: "https://github.com/jayabackenddev/Notes-API-with-FastAPI",
+    github: "https://github.com/jayabackenddev/Fuild-AI-Assessment",
     visibility: "Public"
   },
   {
@@ -169,15 +160,6 @@ export const projects = [
     stack: ["Python"],
     github: "https://github.com/jayabackenddev/AI-Workflow-Automation",
     visibility: "Public"
-  },
-  {
-    name: "Jaya AI Bootcamp",
-    category: "AI",
-    description: "Private Python repository containing AI bootcamp work.",
-    features: ["Private repository"],
-    stack: ["Python"],
-    github: "",
-    visibility: "Private"
   },
   {
     name: "Jaya Portfolio React",
