@@ -162,15 +162,6 @@ export const projects = [
     visibility: "Public"
   },
   {
-    name: "Jaya Portfolio React",
-    category: "Frontend",
-    description: "Full-stack AI Engineer portfolio built with React 19, FastAPI, TypeScript and Docker.",
-    features: ["React portfolio", "Full-stack architecture", "Responsive interface"],
-    stack: ["React 19", "TypeScript", "FastAPI", "Docker"],
-    github: "https://github.com/jayabackenddev/JAYA-PORTFOLIO-REACT",
-    visibility: "Public"
-  },
-  {
     name: "Multi-Document RAG AI Assistant",
     category: "RAG",
     description: "Advanced RAG assistant supporting PDF, Word, Excel and text document intelligence with semantic search and AI-powered Q&A using Ollama.",
