@@ -1396,3 +1396,21 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+.contact-section {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+@media (max-width: 600px) {
+  .contact-actions a {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
